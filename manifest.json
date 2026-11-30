@@ -1,5 +1,5 @@
 {
- "revision": 13,
+ "revision": 14,
  "launcher": {
   "version": "1.3.3",
   "url": "https://github.com/N8lyuG/haos-launcher/releases/latest"
@@ -657,6 +657,132 @@
    "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/journeymap/config/6.0/journeymap.waypoint.config",
    "sha1": "ea30063db5e4ab4a81df1d3dbd81feffeb16caa6",
    "size": 1426
+  },
+  {
+   "path": "haos_rythme/bargain/chart.json",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/bargain/chart.json",
+   "sha1": "2c88eb46311be328e7906b7a7b805175e3a31907",
+   "size": 14971
+  },
+  {
+   "path": "haos_rythme/bargain/inst.ogg",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/bargain/inst.ogg",
+   "sha1": "fdd11a7d65abe5ae407aa3324b70e678f73e4ee1",
+   "size": 3626551
+  },
+  {
+   "path": "haos_rythme/bargain/voix.ogg",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/bargain/voix.ogg",
+   "sha1": "bfa2d415f072262638961412e226a97c6e1a465a",
+   "size": 3540713
+  },
+  {
+   "path": "haos_rythme/cornered/chart.json",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/cornered/chart.json",
+   "sha1": "034e01e971e3e5b16868ca1fa6b4370eb4bbe501",
+   "size": 30197
+  },
+  {
+   "path": "haos_rythme/cornered/inst.ogg",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/cornered/inst.ogg",
+   "sha1": "57d899b461e6e828b3e7fe0aad9e5d5bd4fa4c29",
+   "size": 16958585
+  },
+  {
+   "path": "haos_rythme/cornered/voix_adversaire.ogg",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/cornered/voix_adversaire.ogg",
+   "sha1": "6a41ee4a017e1b1c4c7fd48b3009cc5804a4f5e5",
+   "size": 16563100
+  },
+  {
+   "path": "haos_rythme/cornered/voix_joueur.ogg",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/cornered/voix_joueur.ogg",
+   "sha1": "f325cb0b1bffcddd4b4e5e83f9ffabb6f6d791e5",
+   "size": 13254714
+  },
+  {
+   "path": "haos_rythme/heatwave/chart.json",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/heatwave/chart.json",
+   "sha1": "8ef5561cfa1f93b0b924a3e91ac5808b035e94bc",
+   "size": 23616
+  },
+  {
+   "path": "haos_rythme/heatwave/inst.ogg",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/heatwave/inst.ogg",
+   "sha1": "0386b36bd78e838e9ccfbc75a5348ecb1f263da0",
+   "size": 17070328
+  },
+  {
+   "path": "haos_rythme/heatwave/voix_adversaire.ogg",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/heatwave/voix_adversaire.ogg",
+   "sha1": "cd4c6534ec856bdc3fcb2a08463b1988be505a94",
+   "size": 16976549
+  },
+  {
+   "path": "haos_rythme/heatwave/voix_joueur.ogg",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/heatwave/voix_joueur.ogg",
+   "sha1": "fda5982c8e585c2813596ea742de75284543b872",
+   "size": 16874129
+  },
+  {
+   "path": "haos_rythme/overthrone/chart.json",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/overthrone/chart.json",
+   "sha1": "48517068b99179bcae11fedd537e6eafc6677077",
+   "size": 37490
+  },
+  {
+   "path": "haos_rythme/overthrone/inst.ogg",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/overthrone/inst.ogg",
+   "sha1": "90720220fe0bda4e85312abe2b6a221b05ffc6c8",
+   "size": 13567667
+  },
+  {
+   "path": "haos_rythme/overthrone/voix.ogg",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/overthrone/voix.ogg",
+   "sha1": "cdd7757e4e1d1850145e42183f537b6cd6024690",
+   "size": 13323049
+  },
+  {
+   "path": "haos_rythme/redscreen/chart.json",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/redscreen/chart.json",
+   "sha1": "527273376712a975134da9ec7f7d4b95852b14f3",
+   "size": 29354
+  },
+  {
+   "path": "haos_rythme/redscreen/inst.ogg",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/redscreen/inst.ogg",
+   "sha1": "133d1dedccf234013827bf753dbea2ac8993ff78",
+   "size": 7483915
+  },
+  {
+   "path": "haos_rythme/redscreen/voix_adversaire.ogg",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/redscreen/voix_adversaire.ogg",
+   "sha1": "1eadde97b541515b42fd697b5a89528ed65b6903",
+   "size": 12269385
+  },
+  {
+   "path": "haos_rythme/redscreen/voix_joueur.ogg",
+   "mode": "toujours",
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/haos_rythme/redscreen/voix_joueur.ogg",
+   "sha1": "2677a97216fbd6ab199e241f57a6dcdc6e91da65",
+   "size": 13281127
   }
  ],
  "news": []
