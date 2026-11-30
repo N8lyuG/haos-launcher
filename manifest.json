@@ -8,7 +8,7 @@
  "forge": "47.4.10",
  "server": {
   "name": "Haos",
-  "address": "100.69.91.124:25565"
+  "address": "chords-hipaa.tun.ply.gg"
  },
  "resourcePacks": [
   "vanilla",
