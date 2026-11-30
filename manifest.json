@@ -1,5 +1,5 @@
 {
- "revision": 12,
+ "revision": 13,
  "launcher": {
   "version": "1.3.2",
   "url": "https://github.com/N8lyuG/haos-launcher/releases/latest"
@@ -8,7 +8,7 @@
  "forge": "47.4.10",
  "server": {
   "name": "Haos",
-  "address": "91.197.6.16:20898"
+  "address": "100.69.91.124:25565"
  },
  "resourcePacks": [
   "vanilla",
@@ -300,10 +300,10 @@
    "url": "https://cdn.modrinth.com/data/wdcuURhS/versions/NnUWhMdw/guccivuitton-1.20.1-0.2.2.jar"
   },
   {
-   "file": "haoscore-0.25.267.jar",
-   "sha1": "de7af3d74353576588207b1a23faf61a77d3915b",
-   "size": 13188037,
-   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/mods/haoscore-0.25.267.jar"
+   "file": "haoscore-0.25.343.jar",
+   "sha1": "e505e7e211aa32e56887a0a66471cd81e10cfd68",
+   "size": 13985291,
+   "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/mods/haoscore-0.25.343.jar"
   },
   {
    "file": "haoskart-1.0.5.jar",
@@ -570,12 +570,6 @@
    "url": "https://mediafilez.forgecdn.net/files/8837/684/Thunders%20Tactical%20Arsenal%20V-2.0.0.jar"
   },
   {
-   "file": "trashslot-forge-1.20.1-15.1.5.jar",
-   "sha1": "80cb7633f57f485ccf10b4e9248ee6ce02d0e69e",
-   "size": 117983,
-   "url": "https://mediafilez.forgecdn.net/files/8019/497/trashslot-forge-1.20.1-15.1.5.jar"
-  },
-  {
    "file": "useless-sword-1.20.1-V1.4.2.jar",
    "sha1": "78941d5d1ae989adf7b883aef1223b7461dcaaec",
    "size": 2638762,
@@ -605,8 +599,8 @@
    "path": "resourcepacks/Haos.zip",
    "mode": "toujours",
    "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/resourcepacks/Haos.zip",
-   "sha1": "0ae94959524057b30b1ece53e95f8183cda48bf3",
-   "size": 397185
+   "sha1": "e80b23e676f360c07c08a186eaaab5f7d1f8c35b",
+   "size": 784245
   },
   {
    "path": "resourcepacks/AMA-v3-1.20.1.zip",
@@ -647,8 +641,8 @@
    "path": "config/mtsconfig.json",
    "mode": "toujours",
    "url": "https://raw.githubusercontent.com/N8lyuG/haos-launcher/main/files/config/mtsconfig.json",
-   "sha1": "d290f3d312a1c6e4effb5561f32b8a6a5e1d1b2c",
-   "size": 14410
+   "sha1": "cecafa993767817965558de8f819c5c2431295e4",
+   "size": 14536
   },
   {
    "path": "config/entityculling.json",

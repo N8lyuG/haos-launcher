@@ -298,6 +298,8 @@
       "flowing_water": "Water",
       "flowing_thatch": "fluid_type.decorative_blocks.flowing_thatch",
       "thatch": "fluid_type.decorative_blocks.thatch",
+      "liquide_capsule": "block.haoscore.liquide_capsule",
+      "liquide_capsule_coulant": "block.haoscore.liquide_capsule",
       "flowing_stillwater": "fluid_type.apocalypse_core.stillwater",
       "water": "Water",
       "stillwater": "fluid_type.apocalypse_core.stillwater",
